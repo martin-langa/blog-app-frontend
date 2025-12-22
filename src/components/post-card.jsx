@@ -9,8 +9,8 @@ const PostCard = ({ image, username, timestamp, title, description, tags }) => (
 
         <div className="flex flex-row gap-4 p-2 ">
             {
-                tags.map(tag => (
-                    <TagCard title={tag} />
+                tags.map((tag, index) => (
+                    <TagCard key={index} title={tag} />
                 ))
             }
         </div>
